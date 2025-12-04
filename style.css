@@ -1,0 +1,272 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+/* ---- header ---- */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+.logo {
+    height: 50px;
+}
+
+.nav a {
+    margin-left: 20px;
+}
+
+.btn-blue {
+    background: #2b6df6;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+}
+
+/* ----- hero section ----- */
+
+.hero {
+    position: relative;
+    text-align: center;
+}
+
+.hero-img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.hero-text {
+    padding: 30px 20px;
+    
+}
+
+.hero-text h1 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    font-size: 16px;
+    margin-bottom: 20px;
+    line-height: 1.6; /* espace entre les lignes */
+}
+
+.services {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.services h2 {
+    font-size: 28px;
+    margin-bottom: 40px;
+}
+
+
+.services-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px; /* espace entre les colonnes */
+    flex-wrap: wrap; 
+    
+}
+
+
+.service {
+    width: 250px;
+    background: #f5f5f5;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.service img {
+    width: 60px;
+    margin-bottom: 15px;
+}
+
+.service h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.service p {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.service a {
+    color: #2b6df6;
+    font-weight: bold;
+}
+/* ----- Section Catalogue ----- */
+.catalogue {
+    padding: 50px 20px;
+    text-align: center;
+    background: #f5f5f5; 
+}
+
+.catalogue-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px; /* espace entre les images */
+    flex-wrap: wrap; /* les images passent sous l'autre */
+}
+
+.catalogue-container img {
+    width: 150px;   /* taille des images */
+    height: 150px;
+    object-fit: cover;
+    border-radius: 20px;  
+    margin: 10px;
+    
+}
+.catalogue-container2 {
+    display: flex;
+    justify-content: center;
+    gap: 20px; 
+    flex-wrap: wrap; 
+}
+
+.catalogue-container2 img {
+    width: 150px;   
+    height: 150px;
+    object-fit: cover;
+    border-radius: 20px;  
+    
+}
+
+.temoignage-container{
+    display: flex;
+    justify-content: center;
+    margin-top:20px ;
+    color: #113272;
+    font-size: 20px;
+
+}
+
+.temoignage {
+    text-align: center;
+    padding: 50px 20px;
+   
+}
+
+.temoignage h2 {
+    font-size: 28px;
+    text-align: center;
+    width: 100%;
+}
+
+/* Conteneur */
+.temoignage-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+/* Chaque carte de témoignage */
+.temoignage-card {
+    width: 280px;
+    padding: 20px;
+    border-radius: 20px;
+    color: white;
+    background: linear-gradient(135deg, #3b5bdb, #8a4fff); 
+    text-align: left;
+    margin: 10px;
+}
+
+
+.temoignage-card h3 {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+
+.temoignage-card p {
+    font-weight:400;
+    margin-bottom: 10px;
+}
+
+
+.stars {
+    width: 100px;
+}
+.quote{
+    width: 50px;
+    opacity: 30%;
+}
+
+#h2{
+    padding: 1rem;
+    margin-bottom: 20px;
+    line-height: 1;
+    h2{
+        color: #113272;
+    }
+}
+.offre-card {
+    display: flex;
+    justify-content: space-between;
+    width: 50%;
+    align-items: center;
+    margin-left: 25%;
+    background-color: rgb(243, 240, 240);
+    border: 2px solid rgb(21, 0, 83);
+    border-radius: 20px;
+    height: 13vh;
+}
+.part1 p{
+    padding-left: 20px;
+}
+
+.btn-Essai{
+    background: linear-gradient(135deg, #6c86f0, #8a4fff); 
+    border: none;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size:15px ;
+    color: rgb(246, 245, 245);
+    margin-right:18px ;
+    position: relative;
+    bottom: 25px;
+}
+.price2 {
+    margin-top: -5px;
+}
+.price1{
+    margin-top: -10px;
+}
+.conditions{
+    font-size: 15px;
+    color: rgb(69, 68, 68);
+    font-weight: 400;
+}
+.continuer{
+    background: linear-gradient(135deg, #6c86f0, #8a4fff); 
+    display: flex;
+    justify-content: center;
+    margin-left:600px ;
+    border: #f5f5f5;
+    border-radius: 20px;
+    color: rgb(246, 245, 245);
+    padding: 5px 10px;
+    font-size: 15px;
+    
+}
+.offre-container{
+    background-image:url(images/blue-wave-bg.jpg) ;
+    background-size: cover;
+    height: 70vh;
+}
